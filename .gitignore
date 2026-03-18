@@ -1,0 +1,10 @@
+target/
+*.class
+*.jar
+!src/
+.DS_Store
+*.iml
+.idea/
+.settings/
+.project
+.classpath
